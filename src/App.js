@@ -1,23 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
+import { addProduct, removeProduct, updateQuantity, addUser } from "./actions";
 
 function App() {
+
+  console.log(addProduct({ id: 1, name: "Milk", quantity: 2 }));
+  console.log(removeProduct(1));
+  console.log(updateQuantity(1, 5));
+  console.log(addUser({ id: 1, name: "Ivan", age: 17 }));
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>Lab 44</h1>
+      <p>Check console</p>
     </div>
   );
 }
